@@ -1,6 +1,6 @@
 import os
 
-ENTRY = "Whisk white miso into foaming brown butter, swirl it through the broth, and the noodles turn nutty, silky, and suddenly restaurant-deep."
+ENTRY = "Whisk white miso into foaming brown butter, swirl it through the broth, and the packet noodles turn nutty, silky, and unmistakably restaurant-grade."
 
 def main():
     out_dir = os.environ["MAKEFUN_OUTPUT_DIR"]
